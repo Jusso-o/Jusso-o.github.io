@@ -28,3 +28,8 @@ use the editor.
   own key and store it in Secrets.
 - **Secrets.** Lovable manages them. Do not put secret values in the repo.
 <!-- LOVABLE:END -->
+
+## Project architecture
+- Use TanStack Start with a single-page Portuguese portfolio in the home route, because the owner explicitly requests in-page sections.
+- Keep contact validation in a shared Zod schema and writes in server functions backed by Lovable Cloud; submissions must remain private.
+- Keep project cover presentation separate from project data so CSS artwork can later be replaced with photos without altering card behavior.
