@@ -31,5 +31,6 @@ use the editor.
 
 ## Project architecture
 - Use TanStack Start with a single-page Portuguese portfolio in the home route, because the owner explicitly requests in-page sections.
-- Keep contact validation in a shared Zod schema and writes in server functions backed by Lovable Cloud; submissions must remain private.
+- Keep shared Zod contact validation and send directly to Web3Forms with its public browser access key; the static site must not depend on Cloud or server functions.
+- Prerender the home route and deploy only the verified static artifact through GitHub Actions, because production is hosted on GitHub Pages without a server.
 - Keep project cover presentation separate from project data so CSS artwork can later be replaced with photos without altering card behavior.

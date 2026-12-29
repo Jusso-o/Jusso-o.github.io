@@ -81,13 +81,13 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
     meta: [
       { charSet: "utf-8" },
       { name: "viewport", content: "width=device-width, initial-scale=1" },
-      { title: "Kauã Paiva — Desenvolvedor Front-end" },
-      { name: "description", content: "Portfólio de Kauã Paiva: projetos front-end, aplicações mobile e APIs." },
+      { title: "Kauã de Paiva Rodrigues | Desenvolvedor em Aracaju" },
+      { name: "description", content: "Portfólio de Kauã de Paiva Rodrigues, desenvolvedor júnior em Aracaju, SE. Projetos front-end, aplicações web e mobile e APIs com Java e Node.js." },
       { name: "author", content: "Kauã de Paiva Rodrigues" },
-      { property: "og:title", content: "Kauã Paiva — Desenvolvedor Front-end" },
-      { property: "og:description", content: "Portfólio de Kauã Paiva: projetos front-end, aplicações mobile e APIs." },
+      { property: "og:title", content: "Kauã de Paiva Rodrigues | Desenvolvedor em Aracaju" },
+      { property: "og:description", content: "Portfólio de Kauã de Paiva Rodrigues, desenvolvedor júnior em Aracaju, SE. Projetos front-end, aplicações web e mobile e APIs com Java e Node.js." },
       { property: "og:type", content: "website" },
-      { name: "twitter:card", content: "summary_large_image" },
+      { name: "twitter:card", content: "summary" },
     ],
     links: [
       {
